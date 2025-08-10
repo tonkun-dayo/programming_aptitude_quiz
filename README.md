@@ -31,7 +31,7 @@
 1.  **リポジトリをクローンする**
 
     ```bash
-    git clone https://github.com/your-username/your-repository-name.git
+    git clone https://github.com/tonkun-dayo/programming_aptitude_quiz.git
     ```
 
 2.  **依存関係をインストールする**
